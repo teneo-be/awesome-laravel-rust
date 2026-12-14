@@ -52,6 +52,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ## Notifications and messaging
 
 - [activitysmith-laravel](https://crates.io/crates/activitysmith-laravel) - ActivitySmith: send Push Notifications and Live Activities to your iPhone from Laravel notifications, jobs, and handlers. [Repository](https://github.com/ActivitySmithHQ/activitysmith-rust). By ActivitySmithHQ.
+- [hibira-laravel-rust](https://crates.io/crates/hibira-laravel-rust) - Hibira for Laravel Rust (Preview): chat stored in your own database, with Hibira carrying only realtime hints. [Repository](https://github.com/hibira-io/laravel-rust). By hibira-io.
 - [inertiaui-notifications](https://crates.io/crates/inertiaui-notifications) - Toasts, a notification center, preferences and Web Push for Inertia apps. [Repository](https://github.com/inertiaui/notifications). By inertiaui.
 - [laravel-slack](https://crates.io/crates/laravel-slack) - Interactive Slack apps: slash commands, events, modals, shortcuts, App Home, OAuth and Socket Mode. [Repository](https://github.com/riseno/laravel-slack). By riseno.
 - [laravel-sns-channel](https://crates.io/crates/laravel-sns-channel) - Amazon SNS notification channel: text messages, topics and mobile push. [Repository](https://github.com/riseno/laravel-sns-channel). By riseno.
