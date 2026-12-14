@@ -85,6 +85,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 - [laravel-cloudflare-zero-trust](https://crates.io/crates/laravel-cloudflare-zero-trust) - Cloudflare Access (Zero Trust) authentication. [Repository](https://github.com/returnearly/laravel-rust-cloudflare-zero-trust). By returnearly.
 - [laravel-fortify](https://crates.io/crates/laravel-fortify) - Frontend agnostic authentication backend: a port of Laravel Fortify. [Repository](https://github.com/rivervo/laravel-fortify). By rivervo.
+- [laravel-mfa](https://crates.io/crates/laravel-mfa) - Multi-factor sign-in: TOTP with a QR code, recovery codes, email codes and passkeys, with a policy, step-up and remembered devices. [Repository](https://github.com/riseno/laravel-mfa). By riseno.
 - [laravel-passkeys-rust](https://crates.io/crates/laravel-passkeys-rust) - Passkey login without passwords or usernames. [Repository](https://github.com/mischasigtermans/laravel-passkeys-rust). By mischasigtermans.
 - [laravel-permission](https://crates.io/crates/laravel-permission) - Roles and permissions: a port of spatie/laravel-permission. [Repository](https://github.com/rivervo/laravel-permission). By rivervo.
 - [laravel-rust-disposable-email](https://crates.io/crates/laravel-rust-disposable-email) - Detect and block disposable email addresses. [Repository](https://github.com/eramitgupta/laravel-rust-disposable-email). By eramitgupta.
