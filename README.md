@@ -36,6 +36,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ### Any mail server
 
+- [laravel-mailing-list](https://crates.io/crates/laravel-mailing-list) - Mailing lists for Laravel Rust: double opt-in, campaigns from your own app, one-click unsubscribe, or Mailchimp behind the same API. [Repository](https://github.com/axvilab/laravel-mailing-list-rs). By axvilab.
 - [smtp-for-laravel](https://crates.io/crates/smtp-for-laravel) - SMTP mail transport: send through any SMTP server. [Repository](https://github.com/teneo-be/smtp-for-laravel). By teneo-be.
 
 ### Provider drivers
@@ -56,6 +57,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [inertiaui-notifications](https://crates.io/crates/inertiaui-notifications) - Toasts, a notification center, preferences and Web Push for Inertia apps. [Repository](https://github.com/inertiaui/notifications). By inertiaui.
 - [laravel-slack](https://crates.io/crates/laravel-slack) - Interactive Slack apps: slash commands, events, modals, shortcuts, App Home, OAuth and Socket Mode. [Repository](https://github.com/riseno/laravel-slack). By riseno.
 - [laravel-sns-channel](https://crates.io/crates/laravel-sns-channel) - Amazon SNS notification channel: text messages, topics and mobile push. [Repository](https://github.com/riseno/laravel-sns-channel). By riseno.
+- [laravel-template-engine](https://crates.io/crates/laravel-template-engine) - Templates for emails, documents and notifications that your team edits, stored in the database. [Repository](https://github.com/axvilab/laravel-template-engine-rs). By axvilab.
 - [spatie-laravel-webhook-client](https://crates.io/crates/spatie-laravel-webhook-client) - Receive webhooks. [Repository](https://github.com/spatie/laravel-webhook-client-rust). By spatie.
 - [spatie-laravel-webhook-server](https://crates.io/crates/spatie-laravel-webhook-server) - Send signed webhooks. [Repository](https://github.com/spatie/laravel-webhook-server-rust). By spatie.
 - [turbo-laravel-rust](https://crates.io/crates/turbo-laravel-rust) - Hotwire Turbo: Turbo Streams, Frames, Drive helpers, and Reverb broadcasting. [Repository](https://github.com/gianargamosa/turbo-laravel-rust). By gianargamosa.
@@ -67,9 +69,11 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [laravel-backup](https://crates.io/crates/laravel-backup) - Back up the files and databases of your application: a port of spatie/laravel-backup. [Repository](https://github.com/rivervo/laravel-backup). By rivervo.
 - [laravel-casts](https://crates.io/crates/laravel-casts) - Eloquent-style attribute casts for models: DateCast and DateTimeCast read, write and serialize a date column in a PHP format. [Repository](https://github.com/reynotech/laravel-casts-rust). By reynotech.
 - [laravel-clickhouse](https://crates.io/crates/laravel-clickhouse) - ClickHouse: connections from the environment, typed queries, models, inserts and migrations. [Repository](https://github.com/riseno/laravel-clickhouse). By riseno.
+- [laravel-comments](https://crates.io/crates/laravel-comments) - Comments for Laravel Rust models: threaded replies, moderation, reactions, and events, without N+1 queries. [Repository](https://github.com/axvilab/laravel-comments-rs). By axvilab.
 - [laravel-cross-model-search](https://crates.io/crates/laravel-cross-model-search) - Search several models at once and get one ordered, paginated list of mixed models. [Repository](https://github.com/protonemedia/laravel-rust-cross-model-search). By protonemedia.
 - [laravel-money](https://crates.io/crates/laravel-money) - A currency-safe Money type with database columns, validation and template formatting. [Repository](https://github.com/RanaMoizHaider/laravel-money). By RanaMoizHaider.
 - [laravel-mongodb](https://crates.io/crates/laravel-mongodb) - MongoDB documents, a typed query builder, and cache, session, queue, auth and validation drivers. [Repository](https://github.com/lewislewin/laravel-mongodb). By lewislewin.
+- [laravel-nestedset](https://crates.io/crates/laravel-nestedset) - Nested set trees for Laravel Rust models: fast subtree and ancestor queries, safe under concurrent writes. [Repository](https://github.com/axvilab/laravel-nestedset-rs). By axvilab.
 - [laravel-organization](https://crates.io/crates/laravel-organization) - SaaS accounts and tenancy: organizations, projects, roles, invitations, and models scoped to the current tenant. [Repository](https://github.com/riseno/laravel-organization). By riseno.
 - [laravel-rust-event-sourcing](https://crates.io/crates/laravel-rust-event-sourcing) - Event sourcing and CQRS: aggregate roots, event store, projections, reactors, snapshots, upcasting, and deterministic state replay. [Repository](https://github.com/n7olkachev/laravel-rust-event-sourcing). By n7olkachev.
 - [laravel-rust-tenancy](https://crates.io/crates/laravel-rust-tenancy) - An unofficial multi-tenancy package: a PostgreSQL database per tenant, checked on every query, failing closed. [Repository](https://github.com/jonobuilds/laravel-rust-tenancy). By jonobuilds.
@@ -134,6 +138,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [laravel-rust-tauri](https://crates.io/crates/laravel-rust-tauri) - Build native desktop applications with Laravel Rust and Tauri v2: native windows, tray, menus, dialogs and notifications. [Repository](https://github.com/n7olkachev/laravel-rust-tauri). By n7olkachev.
 - [laravel-rust-ziggy](https://crates.io/crates/laravel-rust-ziggy) - Shares an app's routes with its JavaScript frontend, like Ziggy does for Laravel: a typed route() helper for Inertia apps. [Repository](https://github.com/WentTheFox/laravel-rust-ziggy). By WentTheFox.
 - [laravel-timezones](https://crates.io/crates/laravel-timezones) - Timezone dropdowns: DST-aware timezone lists grouped by continent, a select view, and validation rules. [Repository](https://github.com/Baspa/laravel-timezones-rs). By Baspa.
+- [navis](https://crates.io/crates/navis) - An admin panel for Laravel Rust: tables, forms, filters and actions from your models. [Repository](https://github.com/axvilab/navis-rs). By axvilab.
 - [oxleaf](https://crates.io/crates/oxleaf) - An agent-first CMS for Laravel Rust. [Repository](https://github.com/oxleaf/cms). By oxleaf.
 - [prezet](https://crates.io/crates/prezet) - Typed collections of MDX pages for Laravel Rust applications. By benbjurstrom.
 - [spatie-laravel-markdown](https://crates.io/crates/spatie-laravel-markdown) - Render Markdown with heading anchors and highlighted code. [Repository](https://github.com/spatie/laravel-markdown-rust). By spatie.
@@ -142,6 +147,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ## Deployment and hosting
 
 - [brewless-laravel](https://crates.io/crates/brewless-laravel) - Runs a Laravel Rust application on Brewless: release, schedule and queue routes, trust in the edge, edge caching and mail over SMTP. [Repository](https://github.com/brewless/laravel-rust). By brewless.
+- [laravel-maintenance](https://crates.io/crates/laravel-maintenance) - Database-driven maintenance mode for Laravel Rust: IP whitelist, bypass tokens, scheduled end, 503 page. [Repository](https://github.com/axvilab/laravel-maintenance-rs). By axvilab.
 - [oxidize-laravel](https://crates.io/crates/oxidize-laravel) - Run a Laravel PHP app and a Laravel Rust app side by side, and move routes to Rust one at a time. [Repository](https://github.com/jakub-lipinski/oxidize-for-laravel). By jakub-lipinski.
 
 ## Developer tools and testing
@@ -189,6 +195,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [laravel-calendar](https://crates.io/crates/laravel-calendar) - Calendars: iCalendar feeds people subscribe to, private signed feed links, email invites with updates and cancellations, and add-to-calendar links for Google, Outlook, Microsoft 365, Yahoo and .ics. [Repository](https://github.com/riseno/laravel-calendar). By riseno.
 - [laravel-codicefiscale](https://crates.io/crates/laravel-codicefiscale) - Adapter for the codicefiscale crate. [Repository](https://github.com/robertogallea/laravel-codicefiscale-rs). By robertogallea.
 - [laravel-gcp](https://crates.io/crates/laravel-gcp) - Google Cloud client libraries for Rust, configured from the application's environment. [Repository](https://github.com/riseno/laravel-gcp). By riseno.
+- [laravel-idempotency](https://crates.io/crates/laravel-idempotency) - Idempotency keys for Laravel Rust: a repeated POST gets the first answer back instead of running twice. [Repository](https://github.com/axvilab/laravel-idempotency-rs). By axvilab.
 - [laravel-inventory](https://crates.io/crates/laravel-inventory) - Products, options, variants and stock: holds that never oversell across servers and expire by the database clock, adjustments in an append-only movement log, and stock events through an outbox. [Repository](https://github.com/riseno/laravel-inventory). By riseno.
 - [laravel-localization](https://crates.io/crates/laravel-localization) - Translations, ICU plural rules, locale detection, localized validation messages and translated routes. [Repository](https://github.com/RanaMoizHaider/laravel-localization). By RanaMoizHaider.
 - [laravel-phone-rust](https://crates.io/crates/laravel-phone-rust) - Phone number validation, formatting and database columns. [Repository](https://github.com/mischasigtermans/laravel-phone-rust). By mischasigtermans.
