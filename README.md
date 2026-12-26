@@ -229,6 +229,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [Laravel Rust stats: downloads, GitHub stars and releases](https://rustlaravel.com/stats/) - rustlaravel.com, updated twice a day.
 - [Laravel Rust vs Loco vs Larust](https://rustlaravel.com/posts/laravel-rust-vs-loco-vs-larust/) - rustlaravel.com, 8 December 2026.
 - [What keeps a Laravel Cloud app awake](https://oxleaf.dev/blog/laravel-cloud-scale-to-zero) - Oxleaf, 13 December 2026.
+- [The admin panel is dead. Long live the admin panel!](https://tevkert.dev/blog/the-admin-panel-is-dead) - tevkert.dev, 25 December 2026.
 
 ---
 
