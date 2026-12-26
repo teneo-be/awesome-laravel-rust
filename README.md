@@ -133,6 +133,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ## Admin and UI
 
 - [april-ui-rust](https://crates.io/crates/april-ui-rust) - April UI components for Laravel Rust and MiniJinja. [Repository](https://github.com/yungifez/april-ui-rust). By yungifez.
+- [backroom](https://crates.io/crates/backroom) - Agent-native admin panel for Laravel Rust: one resource definition, six interfaces (web SPA, portals, AI assistant, JSON API, MCP, CLI). [Repository](https://github.com/tevkert/backroom). By tevkert.
 - [halogen](https://crates.io/crates/halogen) - Type-safe admin panel framework for Laravel for Rust. [Repository](https://github.com/halogenhq/halogen). By halogenhq.
 - [inertiaui-modal](https://crates.io/crates/inertiaui-modal) - Open routes in Vue and React modals and slideovers, with a base URL for direct visits. [Repository](https://github.com/inertiaui/modal). By inertiaui.
 - [laravel-rust-admin](https://crates.io/crates/laravel-rust-admin) - Admin panel framework: auto-generated CRUD tables, forms, actions, and dashboard widgets from your models. [Repository](https://github.com/n7olkachev/laravel-rust-admin). By n7olkachev.
