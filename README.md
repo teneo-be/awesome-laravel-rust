@@ -142,6 +142,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [navis](https://crates.io/crates/navis) - An admin panel for Laravel Rust: tables, forms, filters and actions from your models. [Repository](https://github.com/axvilab/navis-rs). By axvilab.
 - [oxleaf](https://crates.io/crates/oxleaf) - An agent-first CMS for Laravel Rust. [Repository](https://github.com/oxleaf/cms). By oxleaf.
 - [prezet](https://crates.io/crates/prezet) - Typed collections of MDX pages for Laravel Rust applications. By benbjurstrom.
+- [shortcodes-for-laravel-rust](https://crates.io/crates/shortcodes-for-laravel-rust) - Shortcodes: let editors place galleries, forms and other blocks in CMS content with tags. [Repository](https://github.com/rustavel-cms/shortcodes-for-laravel-rust). By rustavel-cms.
 - [spatie-laravel-markdown](https://crates.io/crates/spatie-laravel-markdown) - Render Markdown with heading anchors and highlighted code. [Repository](https://github.com/spatie/laravel-markdown-rust). By spatie.
 - [unicon-laravel](https://crates.io/crates/unicon-laravel) - Universal icon component for Laravel Rust. [Repository](https://github.com/unicon-rocks/unicon-laravel). By unicon-rocks.
 
