@@ -76,6 +76,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [laravel-clickhouse](https://crates.io/crates/laravel-clickhouse) - ClickHouse: connections from the environment, typed queries, models, inserts and migrations. [Repository](https://github.com/riseno/laravel-clickhouse). By riseno.
 - [laravel-comments](https://crates.io/crates/laravel-comments) - Comments for Laravel Rust models: threaded replies, moderation, reactions, and events, without N+1 queries. [Repository](https://github.com/axvilab/laravel-comments-rs). By axvilab.
 - [laravel-cross-model-search](https://crates.io/crates/laravel-cross-model-search) - Search several models at once and get one ordered, paginated list of mixed models. [Repository](https://github.com/protonemedia/laravel-rust-cross-model-search). By protonemedia.
+- [laravel-duckdb](https://crates.io/crates/laravel-duckdb) - DuckDB for Laravel Rust: analytics queries, fast appends, migrations, full-text and vector search, reports over the app's own database and Parquet archives. [Repository](https://github.com/axvilab/laravel-duckdb-rs). By axvilab.
 - [laravel-money](https://crates.io/crates/laravel-money) - A currency-safe Money type with database columns, validation and template formatting. [Repository](https://github.com/RanaMoizHaider/laravel-money). By RanaMoizHaider.
 - [laravel-mongodb](https://crates.io/crates/laravel-mongodb) - MongoDB documents, a typed query builder, and cache, session, queue, auth and validation drivers. [Repository](https://github.com/lewislewin/laravel-mongodb). By lewislewin.
 - [laravel-nestedset](https://crates.io/crates/laravel-nestedset) - Nested set trees for Laravel Rust models: fast subtree and ancestor queries, safe under concurrent writes. [Repository](https://github.com/axvilab/laravel-nestedset-rs). By axvilab.
@@ -197,6 +198,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [spatie-laravel-health](https://crates.io/crates/spatie-laravel-health) - Application health checks, history, notifications and monitoring endpoints. [Repository](https://github.com/spatie/laravel-health-rust). By spatie.
 - [spatie-laravel-schedule-monitor](https://crates.io/crates/spatie-laravel-schedule-monitor) - Monitor scheduled tasks. [Repository](https://github.com/spatie/laravel-schedule-monitor-rust). By spatie.
 - [tailcove](https://crates.io/crates/tailcove) - Send your app's logs to Tailcove: a tracing layer that batches lines and ships them in the background, with a service provider for Laravel Rust. [Repository](https://github.com/tailcove/rust). By tailcove.
+- [wiretap-laravel](https://crates.io/crates/wiretap-laravel) - Sends a Laravel Rust app's requests, queries, jobs, commands, logs and errors to Wiretap. [Repository](https://github.com/axvilab/wiretap-laravel-rs). By axvilab.
 
 ## Other
 
