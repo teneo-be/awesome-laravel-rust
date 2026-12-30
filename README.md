@@ -91,6 +91,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [spatie-laravel-tags](https://crates.io/crates/spatie-laravel-tags) - Add tags to your models. [Repository](https://github.com/spatie/laravel-tags-rust). By spatie.
 - [spatie-laravel-translatable](https://crates.io/crates/spatie-laravel-translatable) - JSON-backed model translations. [Repository](https://github.com/spatie/laravel-translatable-rust). By spatie.
 - [tenancy-laravel-rust](https://crates.io/crates/tenancy-laravel-rust) - Multi-tenancy for Laravel Rust applications. [Repository](https://github.com/sitefinitysteve/tenancy-laravel-rust). By sitefinitysteve.
+- [waxjack](https://crates.io/crates/waxjack) - Searchable encrypted columns for Laravel for Rust models. [Repository](https://github.com/UpdevUK/waxjack). By UpdevUK.
 
 ## Auth and security
 
