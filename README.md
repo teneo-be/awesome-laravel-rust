@@ -186,6 +186,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 - [flareapp](https://crates.io/crates/flareapp) - Report errors, logs and traces from Rust applications to Flare. [Repository](https://github.com/spatie/flare-client-rust). By spatie.
 - [flareapp-laravel](https://crates.io/crates/flareapp-laravel) - Connects Flare to Laravel Rust: errors, logs and traces. [Repository](https://github.com/spatie/flare-client-rust). By spatie.
+- [fobwatch](https://crates.io/crates/fobwatch) - A schedule manager for Laravel for Rust: pages where people decide when console commands run and see what each run printed. [Repository](https://github.com/UpdevUK/fobwatch). By UpdevUK.
 - [laravel-health](https://crates.io/crates/laravel-health) - Monitor the health of your application: a port of spatie/laravel-health. [Repository](https://github.com/rivervo/laravel-health). By rivervo.
 - [laravel-log-viewer](https://crates.io/crates/laravel-log-viewer) - A log viewer. [Repository](https://github.com/RanaMoizHaider/laravel-log-viewer). By RanaMoizHaider.
 - [laravel-queue-dashboard](https://crates.io/crates/laravel-queue-dashboard) - A dashboard for queues: throughput, run times, failed jobs, retries and workers, on every queue driver. [Repository](https://github.com/MeysamRezazadeh/laravel-queue-dashboard). By MeysamRezazadeh.
